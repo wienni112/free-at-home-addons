@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "addons": [
+    {
+      "id": "de.wieninger.freeathome.datalogger",
+      "name": "Datenlogger InfluxDB",
+      "version": "1.1.0",
+      "description": "Energieverlauf, Raumtemperaturen und Sollwerte mit InfluxDB 2."
+    },
+    {
+      "id": "de.wieninger.freeathome.evcc",
+      "name": "evcc Energie",
+      "version": "0.4.2",
+      "description": "Energieflüsse, Strompreise und Wallbox-Steuerung über evcc."
+    },
+    {
+      "id": "de.wieninger.freeathome.portasplit",
+      "name": "Midea PortaSplit Gateway",
+      "version": "0.1.9",
+      "description": "Lokale Anbindung von Midea- und Comfee-Klimageräten."
+    },
+    {
+      "id": "de.wieninger.freeathome.heatingtrends",
+      "name": "Heizungsverlauf",
+      "version": "0.1.1",
+      "description": "Verlauf der Ist- und Solltemperaturen von Raumreglern."
+    },
+    {
+      "id": "de.wieninger.freeathome.storeprobe",
+      "name": "Community Store",
+      "version": "0.3.0",
+      "description": "Katalog und Versionsvergleich für Community-Add-ons."
+    }
+  ]
+}
