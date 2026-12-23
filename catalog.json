@@ -11,7 +11,9 @@
       "id": "de.wieninger.freeathome.evcc",
       "name": "evcc Energie",
       "version": "0.4.2",
-      "description": "Energieflüsse, Strompreise und Wallbox-Steuerung über evcc."
+      "description": "Energieflüsse, Strompreise und Wallbox-Steuerung über evcc.",
+      "releaseTag": "evcc-v0.4.2",
+      "sha256": "3883abcf4504d204651aee1c0a53facaa8049a98c328f55800d1f621277d14fc"
     },
     {
       "id": "de.wieninger.freeathome.portasplit",
@@ -28,8 +30,10 @@
     {
       "id": "de.wieninger.freeathome.storeprobe",
       "name": "Community Store",
-      "version": "0.3.0",
-      "description": "Katalog und Versionsvergleich für Community-Add-ons."
+      "version": "0.3.2",
+      "description": "Katalog und Versionsvergleich für Community-Add-ons.",
+      "releaseTag": "store-v0.3.2",
+      "sha256": "75173aa91cedce92a96360debd3d7448afc4e0364664743abedb71a3f9ec2e3a"
     }
   ]
 }
